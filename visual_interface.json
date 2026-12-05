@@ -1,0 +1,87 @@
+{
+  "app": {
+    "title": "Order Approval Dashboard",
+    "icon": "📋",
+    "layout": "wide",
+    "currency_symbol": "₹"
+  },
+  "theme": {
+    "font_family": "Inter, 'Segoe UI', system-ui, sans-serif",
+    "card_radius_px": 12,
+    "card_shadow": true,
+    "muted_text": "#6B7280",
+    "accent": "#2563EB"
+  },
+  "urgency": {
+    "Critical": { "color": "#DC2626", "icon": "🔴", "label": "Critical" },
+    "High":     { "color": "#EA580C", "icon": "🟠", "label": "High" },
+    "Medium":   { "color": "#CA8A04", "icon": "🟡", "label": "Medium" },
+    "Low":      { "color": "#16A34A", "icon": "🟢", "label": "Low" }
+  },
+  "metrics": {
+    "show": ["pending", "urgent", "overdue", "value"],
+    "labels": {
+      "pending": "Pending",
+      "urgent": "Urgent (High/Critical)",
+      "overdue": "Overdue",
+      "value": "Pending value"
+    }
+  },
+  "cards": {
+    "compact_mode": false,
+    "show_color_bar": true,
+    "show_priority_score": true,
+    "show_requester": true,
+    "show_due_label": true
+  },
+  "tabs": {
+    "pending": "Needs my decision",
+    "history": "Decision history",
+    "inventory": "📦 Inventory"
+  },
+  "buttons": {
+    "approve": "Approve",
+    "reject": "Reject",
+    "confirm_reject": "Confirm reject",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "approve_selected": "Approve selected",
+    "reject_selected": "Reject selected",
+    "quick_win": "✅ Approve all Low urgency under limit",
+    "undo": "Undo"
+  },
+  "inventory": {
+    "critical_days": 5,
+    "reorder_target_multiplier": 2,
+    "utilization_warn_pct": 85,
+    "status_colors": { "Critical": "#DC2626", "Low Stock": "#EA580C", "OK": "#16A34A" },
+    "chart_colors": { "Inbound": "#16A34A", "Outbound": "#9F1239", "Adjustments": "#1D4ED8" },
+    "utilization_colors": { "ok": "#15803D", "high": "#B45309" },
+    "po_colors": { "on_time": "#16A34A", "delayed": "#B45309" },
+    "adjust_reasons": ["Count correction", "Damaged / expired", "Customer return", "Other"],
+    "labels": {
+      "banner_title": "ATTENTION",
+      "banner_text": "{n} items need your attention right now",
+      "no_attention": "✅ All stock levels look healthy.",
+      "kpi_skus": "Total Active SKUs",
+      "kpi_value": "Total Stock Value",
+      "kpi_low": "Low Stock Items",
+      "kpi_receipts": "Pending Receipts",
+      "trend_title": "Stock Movement Trend",
+      "warehouse_title": "Warehouse Utilization",
+      "table_title": "Critical Stock Items",
+      "view_all": "Show all stock",
+      "reorder": "Reorder",
+      "reorder_requested": "Requested ✓",
+      "po_title": "Incoming PO Receipts",
+      "receive": "Mark received",
+      "adjust_title": "Adjust stock manually",
+      "apply": "Apply adjustment"
+    }
+  },
+  "messages": {
+    "empty_queue": "🎉 Nothing waiting for you. Inbox zero!",
+    "no_history": "No decisions yet.",
+    "sort_hint": "Sorted by priority score: urgency + spend + deadline + pinned."
+  }
+}
