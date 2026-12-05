@@ -1,0 +1,7 @@
+.venv/
+.env
+flowpilot.db
+flowpilot.db-shm
+flowpilot.db-wal
+__pycache__/
+.pytest_cache/
